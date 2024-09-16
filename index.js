@@ -10,6 +10,9 @@ module.exports = {
   privacyPolicy: require('./privacyPolicy.text.json'),
   reminder: require('./reminder.text.js'),
   note: require('./note.text.js'),
+  templates: {
+    verifyCode: require('./templates/verifyCode.tamplate')
+  }
   errors: require('./errors.text.js'),
   transcribe: require('./transcribe.text'),
   help: require('./help.text.json'),
