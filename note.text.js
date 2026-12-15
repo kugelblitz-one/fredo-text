@@ -78,8 +78,8 @@ module.exports = {
   map_new_address:
     `In order to map a new Email address  please send us *#YOUR_HASHTAG* followed by <Email address>.${newLine(2)}` +
     `*Example:*\n` +
-    `#urgent jhon@gmail.com${newLine(2)}` +
-    `The above example will create a new hashtag *#urgent* that is mapped to  *jhon@gmail.com*.`,
+    `#urgent recipient@example.com${newLine(2)}` +
+    `The above example will create a new hashtag *#urgent* that is mapped to  *recipient@example.com*.`,
   cancel_listmaps: 'You are connected to your Default email now and can add items to it.',
   noticed_hashtag_invalid:
     `This *#hashtag* is not mapped to any email address. ${newLine(2)}` +
